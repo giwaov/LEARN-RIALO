@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Profile • Learn Rialo</title>
+
+  <link rel="icon" type="image/png" href="./rialo-logo.png" />
+  <link rel="apple-touch-icon" href="./rialo-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <div class="bg">
+    <div class="grain"></div>
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+
+  <header class="top">
+    <a class="brand" href="./index.html" aria-label="Back to home">
+      <span class="mark" aria-hidden="true">
+        <img src="./rialo-logo.png" alt="" />
+      </span>
+      <span class="brandText">
+        <span class="brandName">Learn Rialo</span>
+        <span class="brandTag">Profile • Progress • Certificates</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <button class="navBtn" id="navBtn" aria-expanded="false" aria-controls="navMenu">
+        <span class="navBtnIcon" aria-hidden="true"></span>
+        <span class="srOnly">Open menu</span>
+      </button>
+
+      <div class="navMenu" id="navMenu">
+        <a href="./index.html" class="navLink">Home</a>
+        <a href="./index.html#tracks" class="navLink">Courses</a>
+        <a href="./certificates.html" class="navLink">Certificates</a>
+        <a href="./updates.html" class="navLink">Updates</a>
+        <a href="./profile.html" class="navLink isActive">Profile</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="profilePage">
+
+      <!-- Profile card -->
+      <div class="profileHeader">
+        <div class="pUser">
+          <div class="avatar" id="avatarCircle">
+            <img id="avatarImg" alt="" style="display:none;width:100%;height:100%;object-fit:cover;border-radius:999px;" />
+            <span id="avatarLetter">R</span>
+          </div>
+
+
+          <div class="pUserText">
+            <h1 class="pName" id="pName">Rialo Learner</h1>
+            <p class="pEmail" id="pEmail">
+              <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="6811071d280d10090518040d460b0705">[email&#160;protected]</a>
+            </p>
+
+            <div class="pActions">
+              <button class="btn ghost" id="editProfileBtn">
+                Edit profile <i class="fa-solid fa-pen"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pRight">
+          <button class="btn primary" id="signOutBtn">
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            Sign out
+          </button>
+        </div>
+      </div>
+
+      <!-- Stat cards -->
+      <div class="pStats">
+        <div class="pStatCard">
+          <div class="pStatIcon teal"><i class="fa-solid fa-certificate"></i></div>
+          <div class="pStatVal" id="statCerts">0</div>
+          <div class="pStatLabel">Certificates</div>
+        </div>
+
+        <div class="pStatCard">
+          <div class="pStatIcon beige"><i class="fa-solid fa-trophy"></i></div>
+          <div class="pStatVal" id="statCompleted">0</div>
+          <div class="pStatLabel">Completed</div>
+        </div>
+
+        <div class="pStatCard">
+          <div class="pStatIcon tealSoft"><i class="fa-solid fa-clock"></i></div>
+          <div class="pStatVal" id="statInProgress">0</div>
+          <div class="pStatLabel">In progress</div>
+        </div>
+
+        <div class="pStatCard">
+          <div class="pStatIcon beigeSoft"><i class="fa-solid fa-book"></i></div>
+          <div class="pStatVal" id="statTotal">3</div>
+          <div class="pStatLabel">Total courses</div>
+        </div>
+      </div>
+
+      <!-- Course progress panel -->
+      <div class="pPanel">
+        <div class="pPanelTop">
+          <h2>Course Progress</h2>
+          <a class="pLink" href="./index.html#tracks">View all <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+
+        <div class="pEmpty" id="progressEmpty">
+          <div class="pEmptyIcon"><i class="fa-regular fa-book-open"></i></div>
+          <p>You haven’t started any courses yet</p>
+          <a class="btn primary" href="./index.html#tracks">Start Learning</a>
+        </div>
+
+        <div class="pCourses" id="courseList"></div>
+      </div>
+
+    </section>
+
+    <footer class="foot">
+      <span>© <span id="year"></span> Learn Rialo</span>
+      <span class="sep">•</span>
+      <a class="linkBtn" href="./index.html">Home</a>
+    </footer>
+  </main>
+
+  <!-- Modal (reuse your modal styles) -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modalCard" role="document">
+      <div class="modalTop">
+        <h3 id="modalTitle">Title</h3>
+        <button class="iconBtn" id="closeModal" aria-label="Close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modalBody" id="modalBody"></div>
+      <div class="modalActions">
+        <button class="btn ghost" id="modalOk">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts (ORDER MATTERS) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./supabase.js"></script>
+  <script src="./core.js"></script>
+  <script src="./auth.js"></script>
+</body>
+</html>

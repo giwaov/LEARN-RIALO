@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Learn Rialo</title>
+
+  <!-- Rialo logo as favicon -->
+  <link rel="icon" type="image/png" href="./rialo-logo.png" />
+  <link rel="apple-touch-icon" href="./rialo-logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- App styles -->
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Ambient background -->
+  <div class="bg">
+    <div class="grain"></div>
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+
+  <!-- Top bar -->
+  <header class="top">
+    <a class="brand" href="#top" aria-label="Go to top">
+      <span class="mark" aria-hidden="true">
+        <img src="./rialo-logo.png" alt="" />
+      </span>
+      <span class="brandText">
+        <span class="brandName">Learn Rialo</span>
+        <span class="brandTag">Learn • Quiz • Certify • Stay updated</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <button class="navBtn" id="navBtn" aria-expanded="false" aria-controls="navMenu">
+        <span class="navBtnIcon" aria-hidden="true"></span>
+        <span class="srOnly">Open menu</span>
+      </button>
+
+      <div class="navMenu" id="navMenu">
+        <a href="./index.html" class="navLink isActive">Home</a>
+        <a href="./index.html#tracks" class="navLink">Courses</a>
+        <a href="./certificates.html" class="navLink">Certificates</a>
+        <a href="./updates.html" class="navLink">Updates</a>
+        <a href="./profile.html" class="navLink">Profile</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="wrap">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="heroLeft">
+        <p class="pill">
+          <i class="fa-solid fa-sparkles"></i>
+          Rialo learning hub for newbies + community
+        </p>
+
+        <h1 class="heroTitle">
+          Learn Rialo. <span class="accent">Prove it.</span> Get certified.
+        </h1>
+
+        <p class="heroSub">
+          Complete short missions, take quizzes, and earn certificates.
+          Everything works without a backend (saved on this browser).
+          If you add a backend later, you can sync accounts + verification.
+        </p>
+
+        <div class="heroActions">
+          <a class="btn primary" href="#tracks">
+            Start learning <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <button class="btn ghost" id="openProgress">
+            View progress <i class="fa-solid fa-chart-simple"></i>
+          </button>
+          <a class="btn ghost" href="./certificates.html">
+            View certificates <i class="fa-solid fa-certificate"></i>
+          </a>
+        </div>
+
+        <div class="heroStats">
+          <div class="stat">
+            <div class="statK" id="statModules">0</div>
+            <div class="statL">modules completed</div>
+          </div>
+          <div class="stat">
+            <div class="statK" id="statLessons">0</div>
+            <div class="statL">lessons completed</div>
+          </div>
+          <div class="stat">
+            <div class="statK" id="statPercent">0%</div>
+            <div class="statL">overall progress</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right-side visual (NO actions) -->
+      <div class="heroRight">
+        <div class="panel">
+          <div class="panelTop">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="panelTitle">How it works</span>
+          </div>
+
+          <div style="padding:16px 18px;">
+            <ul style="list-style:none; padding:0; margin:0; display:grid; gap:12px;">
+              <li>📘 Learn short modules</li>
+              <li>🧠 Pass quizzes</li>
+              <li>🏆 Earn certificates</li>
+              <li>📂 Sync progress</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tracks -->
+    <section id="tracks" class="section">
+      <div class="sectionHead">
+        <h2>Learning tracks</h2>
+        <p>Structured modules + quizzes to prove you learned.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="cardIcon"><i class="fa-solid fa-compass"></i></div>
+          <h3>Track 01 — Foundations</h3>
+          <p>What Rialo is, why it exists, and the core concepts.</p>
+          <div class="cardMeta">
+            <span><i class="fa-solid fa-book"></i> 4 checkpoints</span>
+            <span><i class="fa-regular fa-clock"></i> ~30 min</span>
+            <span class="tag t1">Beginner</span>
+          </div>
+          <a class="cardBtn" href="module1.html">Open track</a>
+        </article>
+
+        <article class="card">
+          <div class="cardIcon"><i class="fa-solid fa-layer-group"></i></div>
+          <h3>Track 02 — Network & Identity</h3>
+          <p>How Rialo works: performance, identity, and agent-first design.</p>
+          <div class="cardMeta">
+            <span><i class="fa-solid fa-book"></i> 5 checkpoints</span>
+            <span><i class="fa-regular fa-clock"></i> ~40 min</span>
+            <span class="tag t2">Intermediate</span>
+          </div>
+          <a class="cardBtn" href="module2.html">Open track</a>
+        </article>
+
+        <article class="card">
+          <div class="cardIcon"><i class="fa-solid fa-signal"></i></div>
+          <h3>Track 03 — Ecosystem</h3>
+          <p>Use cases, community, and how to stay updated.</p>
+          <div class="cardMeta">
+            <span><i class="fa-solid fa-book"></i> 4 checkpoints</span>
+            <span><i class="fa-regular fa-clock"></i> ~40 min</span>
+            <span class="tag t3">Advanced</span>
+          </div>
+          <a class="cardBtn" href="module3.html">Open track</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Recent Updates (show Keplr integration on home) -->
+    <section id="feed" class="section">
+      <div class="sectionHead">
+        <h2>Recent updates</h2>
+        <p>Latest news and announcements from the Rialo team.</p>
+      </div>
+
+      <!-- ✅ Static highlight: Keplr integration -->
+      <div class="timeline">
+        <div class="tItem">
+          <div class="tBadge"><i class="fa-solid fa-bullhorn"></i></div>
+          <div class="tBody">
+            <h3>Rialo Integrates Keplr Wallet</h3>
+            <p>
+              Rialo has announced an official integration with Keplr Wallet, making Keplr a supported wallet for interacting with the network.
+              This improves onboarding, wallet connectivity, and overall user experience as Rialo moves closer to mainnet readiness.
+              It also signals a focus on interoperability and mature ecosystem tooling.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Keep the “View all updates” CTA -->
+      <div style="margin-top:12px; display:flex; justify-content:center;">
+        <a class="btn primary" href="./updates.html">
+          View all updates <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <!-- Keep old containers (harmless) but hidden since we now show 1 update -->
+      <div class="timeline" id="feedList" style="display:none;"></div>
+      <div class="emptyState" id="feedEmpty" style="display:none;"></div>
+    </section>
+
+    <footer class="foot">
+      <span>©️ <span id="year"></span> Learn Rialo</span>
+      <span class="sep">•</span>
+      <button class="linkBtn" id="openAbout">About</button>
+    </footer>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modalCard" role="document">
+      <div class="modalTop">
+        <h3 id="modalTitle">Title</h3>
+        <button class="iconBtn" id="closeModal" aria-label="Close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modalBody" id="modalBody"></div>
+      <div class="modalActions">
+        <button class="btn ghost" id="modalOk">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./supabase.js"></script>
+  <script src="./core.js"></script>
+  <script src="./auth.js"></script>
+</body>
+</html>

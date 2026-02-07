@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign in • Learn Rialo</title>
+
+  <!-- Rialo logo -->
+  <link rel="icon" type="image/png" href="./rialo-logo.png" />
+  <link rel="apple-touch-icon" href="./rialo-logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Icons + styles -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Ambient background (same as other pages) -->
+  <div class="bg">
+    <div class="grain"></div>
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="top">
+    <a class="brand" href="./index.html" aria-label="Go to home">
+      <span class="mark">
+        <img src="./rialo-logo.png" alt="" />
+      </span>
+      <span class="brandText">
+        <span class="brandName">Learn Rialo</span>
+        <span class="brandTag">Sign in</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <button class="navBtn" id="navBtn" aria-expanded="false" aria-controls="navMenu">
+        <span class="navBtnIcon"></span>
+        <span class="srOnly">Open menu</span>
+      </button>
+
+      <div class="navMenu" id="navMenu">
+        <a href="./index.html" class="navLink">Home</a>
+        <a href="./index.html#tracks" class="navLink">Courses</a>
+        <a href="./certificates.html" class="navLink">Certificates</a>
+        <a href="./updates.html" class="navLink">Updates</a>
+        <a href="./profile.html" class="navLink">Profile</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main class="wrap authPage">
+    <section class="panel" style="padding:18px;">
+      <h1>Sign in</h1>
+
+      <div style="display:grid; gap:10px; max-width:420px;">
+        <input
+          id="authEmail"
+          type="email"
+          placeholder="Email"
+          autocomplete="email"
+          required
+        />
+
+        <input
+          id="authPass"
+          type="password"
+          placeholder="Password"
+          autocomplete="current-password"
+          required
+        />
+
+      <div>
+        <button class="btn primary" id="btnSignIn">Sign in</button>
+        <button class="btn ghost" id="btnSignUp">Create account</button>
+      </div>
+        <p class="muted" id="authMsg"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast (optional but consistent) -->
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts (ORDER MATTERS) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./supabase.js"></script>
+  <script src="./core.js"></script>
+  <script src="./auth.js"></script>
+</body>
+</html>

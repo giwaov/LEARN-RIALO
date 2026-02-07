@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Track 01 – Foundations • Learn Rialo</title>
+
+  <link rel="icon" type="image/png" href="./rialo-logo.png" />
+  <link rel="apple-touch-icon" href="./rialo-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <div class="bg">
+    <div class="grain"></div>
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+
+  <header class="top">
+    <a class="brand" href="./index.html">
+      <span class="mark" aria-hidden="true">
+        <img src="./rialo-logo.png" alt="" />
+      </span>
+      <span class="brandText">
+        <span class="brandName">Learn Rialo</span>
+        <span class="brandTag">Track 01 • Foundations</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <button class="navBtn" id="navBtn" aria-expanded="false" aria-controls="navMenu">
+        <span class="navBtnIcon" aria-hidden="true"></span>
+        <span class="srOnly">Open menu</span>
+      </button>
+
+      <div class="navMenu" id="navMenu">
+        <a href="./index.html" class="navLink">Home</a>
+        <a href="./index.html#tracks" class="navLink isActive">Courses</a>
+        <a href="./certificates.html" class="navLink">Certificates</a>
+        <a href="./updates.html" class="navLink">Updates</a>
+        <a href="./profile.html" class="navLink">Profile</a>
+      </div>
+
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="modulePage">
+      <!-- Header -->
+      <div class="moduleHeader">
+        <a class="backLink" href="./index.html#tracks">
+          <i class="fa-solid fa-arrow-left"></i> Back to tracks
+        </a>
+
+        <div class="mhContent">
+          <div class="mhLeft">
+            <div class="mhIcon"><i class="fa-solid fa-compass"></i></div>
+            <div>
+              <h1>Track 01 – Foundations</h1>
+              <p>What Rialo is, why it exists, and the core concepts.</p>
+            </div>
+          </div>
+
+          <div class="mhRight">
+            <div class="progressRing">
+              <svg width="80" height="80">
+                <circle cx="40" cy="40" r="34" fill="none" stroke="rgba(12,15,16,.10)" stroke-width="6"/>
+                <circle id="progressCircle" cx="40" cy="40" r="34" fill="none" stroke="#2fd4c6" stroke-width="6"
+                  stroke-dasharray="213.6" stroke-dashoffset="213.6" transform="rotate(-90 40 40)"
+                  style="transition: stroke-dashoffset 0.5s ease"/>
+              </svg>
+              <div class="progressText" id="progressPercent">0%</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mhMeta">
+          <span><i class="fa-solid fa-book"></i> 4 checkpoints</span>
+          <span><i class="fa-regular fa-clock"></i> ~30 min</span>
+          <span class="tag t1">Beginner</span>
+        </div>
+      </div>
+
+      <!-- Lessons -->
+      <div class="lessonsGrid">
+        <div class="lessonCard" data-lesson="1">
+          <div class="lcTop">
+            <div class="lcIcon"><i class="fa-solid fa-lightbulb"></i></div>
+            <div class="lcCheck" id="check1">
+              <i class="fa-solid fa-check"></i>
+            </div>
+          </div>
+          <h3>What is Rialo?</h3>
+          <p>Introduction to Rialo, its mission, and what makes it unique.</p>
+          <button class="btn ghost lcBtn" data-lesson="1">
+            <span class="lcBtnText">Start lesson</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <div class="lessonCard" data-lesson="2">
+          <div class="lcTop">
+            <div class="lcIcon"><i class="fa-solid fa-rocket"></i></div>
+            <div class="lcCheck" id="check2">
+              <i class="fa-solid fa-check"></i>
+            </div>
+          </div>
+          <h3>Why Rialo exists</h3>
+          <p>The problem Rialo solves and the vision behind the network.</p>
+          <button class="btn ghost lcBtn" data-lesson="2">
+            <span class="lcBtnText">Start lesson</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <div class="lessonCard" data-lesson="3">
+          <div class="lcTop">
+            <div class="lcIcon"><i class="fa-solid fa-cubes"></i></div>
+            <div class="lcCheck" id="check3">
+              <i class="fa-solid fa-check"></i>
+            </div>
+          </div>
+          <h3>Core concepts</h3>
+          <p>Key principles: decentralization, identity, and performance.</p>
+          <button class="btn ghost lcBtn" data-lesson="3">
+            <span class="lcBtnText">Start lesson</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <div class="lessonCard" data-lesson="4">
+          <div class="lcTop">
+            <div class="lcIcon"><i class="fa-solid fa-road"></i></div>
+            <div class="lcCheck" id="check4">
+              <i class="fa-solid fa-check"></i>
+            </div>
+          </div>
+          <h3>Getting started</h3>
+          <p>First steps with Rialo and how to join the community.</p>
+          <button class="btn ghost lcBtn" data-lesson="4">
+            <span class="lcBtnText">Start lesson</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Quiz CTA -->
+      <div class="quizCTA" id="quizCTA">
+        <div class="qctaIcon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="qctaBody">
+          <h3>Ready for the quiz?</h3>
+          <p>Complete all lessons to unlock the Track 01 quiz and earn your certificate.</p>
+          <div class="qctaProgress" id="qctaProgress">
+            <span id="qctaCompleted">0</span> / 4 lessons completed
+          </div>
+        </div>
+        <button class="btn primary" id="startQuizBtn" disabled>
+          Take quiz <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>© <span id="year"></span> Learn Rialo</span>
+      <span class="sep">•</span>
+      <a class="linkBtn" href="./index.html">Home</a>
+    </footer>
+  </main>
+
+  <!-- Lesson Modal -->
+  <div class="modal" id="lessonModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modalCard large" role="document">
+      <div class="modalTop">
+        <h3 id="lessonTitle">Lesson Title</h3>
+        <button class="iconBtn" id="closeLessonModal" aria-label="Close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modalBody lessonBody" id="lessonBody"></div>
+      <div class="modalActions">
+        <button class="btn primary" id="markComplete">
+          Mark as complete <i class="fa-solid fa-check"></i>
+        </button>
+        <button class="btn ghost" id="closeLessonBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quiz Modal -->
+  <div class="modal" id="quizModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modalCard large" role="document">
+      <div class="modalTop">
+        <h3>Track 01 Quiz – Foundations</h3>
+        <button class="iconBtn" id="closeQuizModal" aria-label="Close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modalBody" id="quizBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts (ORDER MATTERS) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./supabase.js"></script>
+  <script src="./core.js"></script>
+  <script src="./auth.js"></script>
+  <script src="./module1.js"></script>
+</body>
+</html>
