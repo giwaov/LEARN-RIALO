@@ -114,4 +114,4 @@ The architecture is intentionally **backend-flexible**, allowing gradual migrati
 
 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/LEARNRIALO.git
+git clone https://github.com/your-username/LEARN-RIALO.git
